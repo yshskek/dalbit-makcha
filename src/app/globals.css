@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
+/* 기획서 톤: 남색 밤 + 달빛 노랑 */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --night: #121a2e;
+  --night-2: #1c2640;
+  --moon: #f2c14e;
+  --paper: #f4f2ee;
+  --ink: #1a2233;
+  --muted: #6b7280;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+  --color-moon: var(--moon);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--night);
+  color: #fff;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
 }
